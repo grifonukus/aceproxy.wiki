@@ -27,6 +27,14 @@
 `cd \tmp`  
 `wget "http://dl.acestream.org/linux/acestream_3.1.16_ubuntu_14.04_x86_64.tar.gz"`  
 
-**Извлекаем и перемещаем в домашнюю директорию, в каталог _acestreamengine_ (либы движок будет искать в нём)**  
+**Извлекаем и перемещаем в домашнюю директорию, в каталог _acestreamengine_  
+ (либы движок будет искать в нём)**  
 `tar zxvf acestream_3.1.16_ubuntu_14.04_x86_64.tar.gz`  
 `mv /tmp/acestream_3.1.16_ubuntu_14.04_x86_64/ /home/you_user/acestreamengine`  
+
+**Заменяем исполняющий файл AceStrem, чтобы запускалась более свежая версия**  
+`mv /usr/bin/acestreamengine /usr/bin/acestreamengine.bak ` - сохраним оригинал на всякий
+`ln -s /home/you_user/acestreamengine/acestreamengine /usr/bin/acestreamengine` - кидаем симлинк  
+
+Пробуем запустить `acestreamengine --client-consol`, если есть ошибки, чешем репу, думаем "что же пошло ни так..." Исправляем.
+
