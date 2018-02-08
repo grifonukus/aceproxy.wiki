@@ -33,7 +33,7 @@
 `mv /tmp/acestream_3.1.16_ubuntu_14.04_x86_64/ /home/you_user/acestreamengine`  
 
 **Заменяем исполняющий файл AceStrem, чтобы запускалась более свежая версия**  
-`mv /usr/bin/acestreamengine /usr/bin/acestreamengine.bak ` - сохраним оригинал на всякий
+`mv /usr/bin/acestreamengine /usr/bin/acestreamengine.bak ` - сохраним оригинал на всякий  
 `ln -s /home/you_user/acestreamengine/acestreamengine /usr/bin/acestreamengine` - кидаем симлинк  
 
 Пробуем запустить `acestreamengine --client-consol`  
