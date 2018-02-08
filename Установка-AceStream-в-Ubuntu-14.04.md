@@ -1,4 +1,4 @@
-# Установка Ubuntu 14.04
+# Установка AceStream в Ubuntu 14.04
 
 ### Установка движка AceStream
 
