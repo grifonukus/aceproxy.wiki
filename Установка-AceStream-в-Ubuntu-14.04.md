@@ -24,7 +24,7 @@
 `sudo apt-get install python-apsw`  
 
 **Скачиваем дистриб AceStream**  
-`cd \tmp`  
+`cd /tmp`  
 `wget "http://dl.acestream.org/linux/acestream_3.1.16_ubuntu_14.04_x86_64.tar.gz"`  
 
 **Извлекаем и перемещаем в домашнюю директорию, в каталог _acestreamengine_  
