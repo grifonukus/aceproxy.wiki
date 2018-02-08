@@ -23,12 +23,10 @@
 `sudo apt-get install python-m2crypto`  
 `sudo apt-get install python-apsw`  
 
-**Создаём каталог _acestreamengine_ в домашней директории /home/_you_user_**  
-(либы движок будет искать в ней)  
-`mkdir /home/you_user/acestreamengine`  
-
 **Скачиваем дистриб AceStream**  
+`cd \tmp`  
 `wget "http://dl.acestream.org/linux/acestream_3.1.16_ubuntu_14.04_x86_64.tar.gz"`  
 
-**Извлекаем**
-``
+**Извлекаем и перемещаем в домашнюю директорию, в каталог _acestreamengine_ (либы движок будет искать в нём)**  
+`tar zxvf acestream_3.1.16_ubuntu_14.04_x86_64.tar.gz`  
+`mv /tmp/acestream_3.1.16_ubuntu_14.04_x86_64/ /home/you_user/acestreamengine`  
