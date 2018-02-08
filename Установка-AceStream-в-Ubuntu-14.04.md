@@ -36,5 +36,6 @@
 `mv /usr/bin/acestreamengine /usr/bin/acestreamengine.bak ` - сохраним оригинал на всякий
 `ln -s /home/you_user/acestreamengine/acestreamengine /usr/bin/acestreamengine` - кидаем симлинк  
 
-Пробуем запустить `acestreamengine --client-consol`, если есть ошибки, чешем репу, думаем "что же пошло ни так..." Исправляем.
+Пробуем запустить `acestreamengine --client-consol`  
+Если есть ошибки, чешем репу, думаем "что же пошло ни так..." Исправляем.
 
