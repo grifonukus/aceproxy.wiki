@@ -17,3 +17,18 @@
 **Смотрим что поставилось** <br/>
 `acestreamengine -v` <br/>
 `version: 3.0.3 revision: 1355`
+
+**Тянем зависимости для версии 3.1.х** <br/>
+`sudo apt-get install python-setuptools`  
+`sudo apt-get install python-m2crypto`  
+`sudo apt-get install python-apsw`  
+
+**Создаём каталог _acestreamengine_ в домашней директории /home/_you_user_**  
+(либы движок будет искать в ней)  
+`mkdir /home/you_user/acestreamengine`  
+
+**Скачиваем дистриб AceStream**  
+`wget "http://dl.acestream.org/linux/acestream_3.1.16_ubuntu_14.04_x86_64.tar.gz"`  
+
+**Извлекаем**
+``
