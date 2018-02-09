@@ -8,7 +8,7 @@
 `echo 'deb http://repo.acestream.org/ubuntu/ trusty main' | sudo tee /etc/apt/sources.list.d/acestream.list`  <br/>
 
 **Добавляем ключ** <br/>
-`wget -O - http://repo.acestream.org/keys/acestream.public.key | apt-key add -`
+`wget -q -O - http://repo.acestream.org/keys/acestream.public.key | sudo apt-key add -`
 
 **Обновляем пакеты и устанавливаем AceStreaam** <br/>
 `sudo apt-get update`  <br/>
