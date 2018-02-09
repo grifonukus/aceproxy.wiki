@@ -12,7 +12,7 @@
 
 **Обновляем пакеты и устанавливаем AceStreaam** <br/>
 `sudo apt-get update`  <br/>
-`sudo apt-get install acestream-engine`
+`sudo apt-get install acestream-full`
 
 **Смотрим что поставилось** <br/>
 `acestreamengine -v` <br/>
