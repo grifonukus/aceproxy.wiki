@@ -25,7 +25,7 @@
 
 **Скачиваем дистриб AceStream**  
 `cd /tmp`  
-`wget "http://dl.acestream.org/linux/acestream_3.1.16_ubuntu_14.04_x86_64.tar.gz"`  
+`wget http://dl.acestream.org/linux/acestream_3.1.16_ubuntu_14.04_x86_64.tar.gz`  
 
 **Извлекаем и перемещаем в домашнюю директорию, в каталог _acestreamengine_  
  (либы движок будет искать в нём)**  
