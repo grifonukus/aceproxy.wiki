@@ -5,7 +5,7 @@
 Для начала ставим версию из репозитория, а уж потом обновляем её до актуальной 3.1.16 простой заменой файлов (делается для того, чтобы работал плагин torrentfilms, на версии из репозитория плагин сыпит ошибки).
 
 **Добавляем репозиторий** <br/>
-`sudo deb http://repo.acestream.org/ubuntu/ trusty main`  <br/>
+`echo 'deb http://repo.acestream.org/ubuntu/ trusty main' | sudo tee /etc/apt/sources.list.d/acestream.list`  <br/>
 
 **Добавляем ключ** <br/>
 `wget -O - http://repo.acestream.org/keys/acestream.public.key | apt-key add -`
